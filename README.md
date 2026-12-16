@@ -93,7 +93,11 @@ I enjoy combining creativity with technology, experimenting with AI tools, and t
 ---
 
 ## 🐍 My Contribution Journey
+<div align="center">
 
+<img src="https://raw.githubusercontent.com/ShuqranRasheedSiddiqui/ShuqranRasheedSiddiqui/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
 <div align="center">
 
 <!-- Contribution snake will be added after setting up GitHub Actions -->
